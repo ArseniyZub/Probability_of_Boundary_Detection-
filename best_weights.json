@@ -1,0 +1,8 @@
+{
+    "brightness": 0.4,
+    "color": 0.5,
+    "texton": 0.1,
+    "canny": 0.25,
+    "sobel": 0.75,
+    "threshold": 0.3
+}
